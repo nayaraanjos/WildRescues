@@ -1,0 +1,10 @@
+Website Sitemap
+
+http://www.exampledomain.com/index.html
+http://www.exampledomain.com/home.html
+http://www.exampledomain.com/aboutus.html
+http://www.exampledomain.com/partnership.html
+http://www.exampledomain.com/gallery.html
+http://www.exampledomain.com/faqs.html
+http://www.exampledomain.com/contact.html
+
